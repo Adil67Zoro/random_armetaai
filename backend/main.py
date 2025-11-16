@@ -23,7 +23,7 @@ app.add_middleware(
 )
 
 # Load the YOLO model
-MODEL_PATH = "/Users/hixie/Desktop/full-stack random/best.pt"
+MODEL_PATH = "best.pt"
 model = YOLO(MODEL_PATH)
 
 # Confidence threshold for filtering detections
